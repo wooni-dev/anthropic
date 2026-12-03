@@ -1,0 +1,25 @@
+{
+  "url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "section": "research",
+  "slug": "finding-logic-bugs",
+  "title": "Finding logic bugs without general-purpose bug oracles",
+  "title_source": "page",
+  "published": "2026-12-02",
+  "lastmod": "2026-12-02T17:04:45.768Z",
+  "summary": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+  "subjects": [
+    "Cybersecurity",
+    "Coding",
+    "Benchmarks",
+    "Claude Code",
+    "Agents"
+  ],
+  "categories": [
+    "Frontier Red Team"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-03",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}

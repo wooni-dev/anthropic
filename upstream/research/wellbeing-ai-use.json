@@ -1,0 +1,23 @@
+{
+  "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "section": "research",
+  "slug": "wellbeing-ai-use",
+  "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+  "title_source": "listing",
+  "published": "2026-12-02",
+  "lastmod": "2026-12-02T19:23:51.443Z",
+  "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+  "subjects": [
+    "economy-and-society",
+    "claude",
+    "Wellbeing"
+  ],
+  "categories": [
+    "Societal Impacts"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-03",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
