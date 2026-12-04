@@ -1,0 +1,19 @@
+{
+  "url": "https://www.anthropic.com/research/honeytokens",
+  "section": "research",
+  "slug": "honeytokens",
+  "title": "Containing AI agents with honeytokens",
+  "title_source": "listing",
+  "published": "2026-12-03",
+  "lastmod": "2026-12-03T16:05:18.153Z",
+  "summary": null,
+  "subjects": [],
+  "categories": [
+    "Frontier Red Team"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-04",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
