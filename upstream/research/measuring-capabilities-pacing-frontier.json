@@ -1,0 +1,21 @@
+{
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "section": "research",
+  "slug": "measuring-capabilities-pacing-frontier",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "title_source": "listing",
+  "published": "2026-12-04",
+  "lastmod": "2026-12-04T19:19:20.399Z",
+  "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+  "subjects": [
+    "understanding-ai",
+    "safety",
+    "Scaling laws"
+  ],
+  "categories": [],
+  "state": "active",
+  "first_seen": "2026-12-05",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
