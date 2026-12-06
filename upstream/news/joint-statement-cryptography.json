@@ -1,0 +1,26 @@
+{
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "section": "news",
+  "slug": "joint-statement-cryptography",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "title_source": "listing",
+  "published": "2026-12-05",
+  "lastmod": "2026-12-05T19:47:04.749Z",
+  "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+  "subjects": [
+    "understanding-ai",
+    "anthropic",
+    "policy",
+    "safety",
+    "Cybersecurity"
+  ],
+  "categories": [
+    "Announcements",
+    "announcements"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-06",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
