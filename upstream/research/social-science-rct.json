@@ -1,0 +1,19 @@
+{
+  "url": "https://www.anthropic.com/research/social-science-rct",
+  "section": "research",
+  "slug": "social-science-rct",
+  "title": "Can coding agents accelerate social science?",
+  "title_source": "listing",
+  "published": "2026-12-07",
+  "lastmod": "2026-12-07T20:05:22.778Z",
+  "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+  "subjects": [],
+  "categories": [
+    "Economics"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-08",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
