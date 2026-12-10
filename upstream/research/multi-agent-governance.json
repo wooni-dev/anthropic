@@ -1,0 +1,25 @@
+{
+  "url": "https://www.anthropic.com/research/multi-agent-governance",
+  "section": "research",
+  "slug": "multi-agent-governance",
+  "title": "The political economy of multi-agent governance",
+  "title_source": "listing",
+  "published": "2026-12-09",
+  "lastmod": "2026-12-09T18:26:33.003Z",
+  "summary": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+  "subjects": [
+    "understanding-ai",
+    "safety",
+    "economy-and-society",
+    "claude",
+    "Agents"
+  ],
+  "categories": [
+    "Societal Impacts"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-10",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
