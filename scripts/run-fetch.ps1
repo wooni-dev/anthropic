@@ -14,8 +14,11 @@ $utf8 = New-Object System.Text.UTF8Encoding($false)
 
 $before = (git rev-parse HEAD)
 
+# 의존성이 설치된 프로젝트 .venv 의 python 을 쓴다 (시스템 python 에는 bs4 등이 없다)
+$python = Join-Path $root ".venv\Scripts\python.exe"
+
 # PowerShell 5.1 은 python 의 stderr 를 오류 객체로 감싸므로, 출력 리디렉션은 cmd 에 맡긴다
-cmd /c "python -m sync.cli fetch >> `"$log`" 2>&1"
+cmd /c "`"`"$python`" -m sync.cli fetch >> `"$log`" 2>&1`""
 $code = $LASTEXITCODE
 
 if ($code -eq 0 -and (git rev-parse HEAD) -ne $before) {
