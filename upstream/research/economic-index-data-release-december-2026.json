@@ -1,0 +1,24 @@
+{
+  "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "section": "research",
+  "slug": "economic-index-data-release-december-2026",
+  "title": "Anthropic Economic Index data release: December 2026",
+  "title_source": "listing",
+  "published": "2026-12-15",
+  "lastmod": "2026-12-15T10:00:13.188Z",
+  "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+  "subjects": [
+    "economy-and-society",
+    "safety",
+    "claude",
+    "Economic Index"
+  ],
+  "categories": [
+    "Economics"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-16",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "section": "news",
+  "slug": "disrupting-deceptive-recruitment-russia",
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "title_source": "listing",
+  "published": "2026-12-15",
+  "lastmod": "2026-12-15T19:10:55.553Z",
+  "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+  "subjects": [
+    "safety",
+    "policy",
+    "anthropic",
+    "Threat Intelligence"
+  ],
+  "categories": [
+    "security",
+    "Security"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-16",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
