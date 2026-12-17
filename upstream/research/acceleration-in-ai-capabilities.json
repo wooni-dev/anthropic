@@ -5,9 +5,15 @@
   "title": "Understanding the acceleration in AI capabilities",
   "title_source": "listing",
   "published": "2026-12-10",
-  "lastmod": "2026-12-10T22:18:49.200Z",
+  "lastmod": "2026-12-16T11:39:59.860Z",
   "summary": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-  "subjects": [],
+  "subjects": [
+    "understanding-ai",
+    "economy-and-society",
+    "anthropic",
+    "beneficial-deployments",
+    "Scaling laws"
+  ],
   "categories": [
     "Economics"
   ],

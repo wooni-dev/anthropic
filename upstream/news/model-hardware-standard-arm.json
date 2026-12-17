@@ -1,0 +1,26 @@
+{
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "section": "news",
+  "slug": "model-hardware-standard-arm",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "title_source": "listing",
+  "published": "2026-12-16",
+  "lastmod": "2026-12-16T15:50:13.276Z",
+  "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+  "subjects": [
+    "anthropic",
+    "understanding-ai",
+    "claude",
+    "Partnerships"
+  ],
+  "categories": [
+    "announcements",
+    "physical-ai",
+    "Announcements"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-17",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
