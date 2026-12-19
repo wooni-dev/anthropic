@@ -1,0 +1,17 @@
+{
+  "url": "https://www.anthropic.com/research/progress-on-flashprove",
+  "section": "research",
+  "slug": "progress-on-flashprove",
+  "title": "Progress on FlashProve: New features and improved efficiency",
+  "title_source": "listing",
+  "published": "2026-12-17",
+  "lastmod": "2026-12-18T16:08:01.450Z",
+  "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+  "subjects": [],
+  "categories": [],
+  "state": "active",
+  "first_seen": "2026-12-19",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
