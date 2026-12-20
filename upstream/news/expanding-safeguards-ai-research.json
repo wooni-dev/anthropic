@@ -1,0 +1,25 @@
+{
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "section": "news",
+  "slug": "expanding-safeguards-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "title_source": "listing",
+  "published": "2026-12-18",
+  "lastmod": "2026-12-19T16:01:24.149Z",
+  "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+  "subjects": [
+    "safety",
+    "claude",
+    "policy",
+    "understanding-ai",
+    "Safeguards"
+  ],
+  "categories": [
+    "safeguards"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-20",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
