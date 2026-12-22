@@ -1,0 +1,23 @@
+{
+  "url": "https://www.anthropic.com/research/aligning-claude",
+  "section": "research",
+  "slug": "aligning-claude",
+  "title": "Sharing our current approach to aligning Claude",
+  "title_source": "listing",
+  "published": "2026-12-21",
+  "lastmod": "2026-12-21T17:47:59.405Z",
+  "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+  "subjects": [
+    "safety",
+    "understanding-ai",
+    "Alignment"
+  ],
+  "categories": [
+    "Alignment"
+  ],
+  "state": "active",
+  "first_seen": "2026-12-22",
+  "removed_at": null,
+  "moved_from": [],
+  "moved_to": null
+}
