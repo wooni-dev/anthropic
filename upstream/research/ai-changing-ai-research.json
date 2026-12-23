@@ -5,9 +5,14 @@
   "title": "How AI is changing AI research",
   "title_source": "listing",
   "published": "2026-12-21",
-  "lastmod": "2026-12-21T23:52:55.393Z",
+  "lastmod": "2026-12-22T16:46:53.780Z",
   "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-  "subjects": [],
+  "subjects": [
+    "economy-and-society",
+    "understanding-ai",
+    "safety",
+    "How people use AI"
+  ],
   "categories": [],
   "state": "active",
   "first_seen": "2026-12-22",

@@ -5,7 +5,7 @@
   "title": "How we built our multi-agent research system",
   "title_source": "listing",
   "published": "2025-06-13",
-  "lastmod": "2026-10-09T06:14:11.000Z",
+  "lastmod": "2026-12-22T19:16:39.737Z",
   "summary": "Our Research feature uses multiple Claude agents to explore complex topics more effectively. We share the engineering challenges and the lessons we learned from building this system.",
   "subjects": [
     "understanding-ai",
